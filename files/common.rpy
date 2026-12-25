@@ -1,4 +1,4 @@
-﻿﻿translate spanish strings:
+﻿translate spanish strings:
 
     # renpy/common/00action_file.rpy:26
     old "{#weekday}Monday"
@@ -503,6 +503,3 @@
     # renpy/common/_errorhandling.rpym:796
     old "Parsing the script failed."
     new "La compilación del script falló."
-    
-    old "Return"
-    new "Volver"
